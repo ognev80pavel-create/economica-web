@@ -1,27 +1,95 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="ru">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="ECONOMICA — понятный гид по экономике, рынкам и международной торговле.">
-<meta name="theme-color" content="#101a27">
-<title>ECONOMICA — экономика вокруг нас</title>
-<style>
-:root{--ink:#101a27;--panel:#192a3c;--paper:#f3f5f2;--lime:#c7f36a;--muted:#a9b8c2;--blue:#6ea2ff}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 Arial,sans-serif}a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}.header{position:sticky;top:0;background:#101a27f2;color:white;z-index:5}.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-weight:900;letter-spacing:2px}.brand b{color:var(--lime)}.links{display:flex;gap:25px;font-size:13px;color:#d0d9df}.links a:hover{color:var(--lime)}.cta,.btn{display:inline-block;padding:12px 18px;background:var(--lime);color:var(--ink);font-weight:bold;font-size:13px}.hero{background:var(--ink);color:white;padding:90px 0 25px;overflow:hidden}.hero-grid{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}.eyebrow{font:11px monospace;letter-spacing:2px;color:#a8c85b}.hero h1{font-size:clamp(48px,7vw,82px);line-height:1.02;letter-spacing:-3px;margin:20px 0}.hero em,h2 em{font-style:normal;color:var(--lime)}.lead{max-width:480px;color:#b7c3cd}.hero-art{background:#1b2a39;border:1px solid #ffffff20;padding:20px}.hero-art svg{width:100%;height:auto}.small{font:11px monospace;color:#81909b;margin-top:12px}.hero-bottom{display:flex;justify-content:space-between;gap:15px;margin-top:70px;padding-top:20px;border-top:1px solid #ffffff20;color:#8998a4;font:10px monospace;letter-spacing:1px}.section{padding:90px 0}.split{display:grid;grid-template-columns:1fr .8fr;gap:65px;align-items:end;margin-bottom:42px}h2{font-size:clamp(34px,4vw,52px);line-height:1.08;letter-spacing:-1.5px;margin:10px 0}.summary{color:#66737d}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{padding:28px;min-height:250px;background:#172738;color:white}.card:nth-child(2){background:#e2e8e4;color:var(--ink)}.card:nth-child(3){background:var(--lime);color:var(--ink)}.num{font:12px monospace;opacity:.6}.card h3{margin:32px 0 8px;font-size:23px}.card p{font-size:14px}.tags{font:10px monospace;letter-spacing:1px;margin-top:22px;opacity:.7}.dark{background:var(--ink);color:white}.indicators{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px}.indicator{display:grid;grid-template-columns:55px 1fr;gap:18px;padding:20px 0;border-bottom:1px solid #ffffff24}.symbol{color:var(--lime);font:14px monospace}.indicator h3{margin:0 0 5px}.indicator p{margin:0;color:#aebbc4;font-size:14px}.trade{display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:center}.trade svg{width:100%;background:#e1e8e4}.trade-list article{padding:16px 0;border-bottom:1px solid #d5dcd7}.trade-list h3{margin:0}.trade-list p{margin:5px 0;color:#69747c;font-size:14px}.practice{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}.calc{background:#1b2a39;color:white;padding:30px}.calc label{display:block;font-size:13px;margin:14px 0 5px}.calc input{width:100%;padding:13px;border:1px solid #607080;background:#101a27;color:white;font-size:17px}.calc button{border:0;margin-top:18px;cursor:pointer}.result{margin-top:22px;padding:20px;background:#263f50}.result strong{display:block;color:var(--lime);font-size:34px}.resources{display:grid;grid-template-columns:1fr 1fr;gap:50px}.resources a{display:block;padding:15px 0;border-bottom:1px solid #d6ddd8}.resources a span{color:#8b969d;font:11px monospace;margin-right:15px}.footer{background:#101a27;color:#aab7c0;padding:35px 0;font-size:12px}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
-@media(max-width:760px){.links{display:none}.hero-grid,.split,.indicators,.trade,.practice,.resources{grid-template-columns:1fr;gap:30px}.hero{padding-top:55px}.hero-bottom{flex-wrap:wrap;margin-top:45px}.cards{grid-template-columns:1fr}.section{padding:65px 0}.hero h1{font-size:55px}}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Учебный сайт о причинах и последствиях инфляции.">
+  <title>Инфляция — простыми словами</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: Arial, sans-serif; line-height: 1.6; color: #252525; background: #f4f6f8; }
+    header { background: #244b70; color: white; padding: 22px 0; }
+    .container { width: min(900px, 92%); margin: auto; }
+    header h1 { margin: 0; font-size: 28px; }
+    nav { margin-top: 10px; }
+    nav a { color: white; margin-right: 18px; text-decoration: none; }
+    main { background: white; padding: 28px; margin: 28px auto; border-radius: 8px; }
+    h2 { color: #244b70; margin-top: 30px; }
+    h3 { margin-bottom: 5px; }
+    .photo { width: 100%; max-height: 360px; object-fit: cover; border-radius: 6px; }
+    figure { margin: 20px 0; }
+    figcaption { color: #666; font-size: 13px; margin-top: 6px; }
+    .note { background: #edf3f8; border-left: 4px solid #477ba8; padding: 14px 18px; margin: 20px 0; }
+    li { margin: 7px 0; }
+    a { color: #245d8c; }
+    footer { text-align: center; color: #666; padding: 10px 0 28px; font-size: 14px; }
+    @media (max-width: 600px) { main { padding: 19px; } nav a { display: inline-block; margin: 5px 12px 5px 0; } }
+  </style>
 </head>
 <body>
-<header class="header"><nav class="wrap nav" aria-label="Основная навигация"><a class="brand" href="#top">ECONOM<b>ICA</b></a><div class="links"><a href="#basics">Основы</a><a href="#indicators">Показатели</a><a href="#world">Мировая экономика</a><a href="#practice">Практика</a></div><a class="cta" href="#practice">Изучить тему ↗</a></nav></header>
-<main id="top">
-<section class="hero"><div class="wrap hero-grid"><div><p class="eyebrow">ГИД ПО МИРУ ЭКОНОМИКИ</p><h1>Экономика —<br><em>это про нас.</em></h1><p class="lead">От цены утреннего кофе до международной торговли — экономические решения окружают нас каждый день. Разберёмся, как устроена эта система.</p><a class="btn" href="#basics">Начать изучение →</a></div><figure class="hero-art"><svg viewBox="0 0 600 390" role="img" aria-labelledby="chart-title"><title id="chart-title">Иллюстрация экономического роста</title><path d="M30 330H570M30 250H570M30 170H570M30 90H570" stroke="#718494" opacity=".3" stroke-dasharray="4 8"/><g fill="#c7f36a"><rect x="85" y="235" width="48" height="95"/><rect x="175" y="195" width="48" height="135"/><rect x="265" y="150" width="48" height="180"/><rect x="355" y="105" width="48" height="225"/><rect x="445" y="55" width="48" height="275"/></g><path d="M55 265Q150 245 210 210T350 145T535 45" fill="none" stroke="#fff" stroke-width="4"/><path d="M510 48l25-3-7 24" fill="none" stroke="#c7f36a" stroke-width="4"/></svg><figcaption class="small">ECONOMIC PULSE / РОСТ • РЕСУРСЫ • ВЫБОР</figcaption></figure></div><div class="wrap hero-bottom"><span>МИКРОЭКОНОМИКА</span><span>МАКРОЭКОНОМИКА</span><span>ГЛОБАЛЬНЫЕ РЫНКИ</span><span>ФИНАНСЫ</span></div></section>
-<section class="section" id="basics"><div class="wrap"><div class="split"><div><p class="eyebrow">01 / ФУНДАМЕНТ</p><h2>Сначала — <em>самое важное.</em></h2></div><p class="summary">Экономика изучает, как люди и организации используют ограниченные ресурсы, чтобы удовлетворять свои потребности.</p></div><div class="cards"><article class="card"><span class="num">01</span><h3>Микроэкономика</h3><p>Изучает поведение отдельных участников рынка: потребителей, работников и компаний.</p><div class="tags">СПРОС • ПРЕДЛОЖЕНИЕ • ЦЕНА</div></article><article class="card"><span class="num">02</span><h3>Макроэкономика</h3><p>Рассматривает экономику страны в целом и общие процессы, которые влияют на общество.</p><div class="tags">ВВП • ИНФЛЯЦИЯ • ЗАНЯТОСТЬ</div></article><article class="card"><span class="num">03</span><h3>Мировая экономика</h3><p>Объясняет взаимосвязи государств через торговлю, инвестиции, технологии и финансы.</p><div class="tags">ЭКСПОРТ • ИМПОРТ • ВАЛЮТА</div></article></div></div></section>
-<section class="section dark" id="indicators"><div class="wrap indicators"><div><p class="eyebrow">02 / ЭКОНОМИЧЕСКИЙ ПУЛЬС</p><h2>Четыре цифры, <em>которые многое говорят.</em></h2><p class="summary">Экономисты используют систему показателей, чтобы оценивать состояние экономики и сравнивать изменения во времени.</p><a class="btn" href="https://www.worldbank.org/" target="_blank" rel="noopener noreferrer">Данные Всемирного банка ↗</a></div><div><article class="indicator"><span class="symbol">GDP</span><div><h3>Валовой внутренний продукт</h3><p>Рыночная стоимость конечных товаров и услуг, произведённых в стране за период.</p></div></article><article class="indicator"><span class="symbol">CPI</span><div><h3>Инфляция</h3><p>Устойчивый рост общего уровня цен, из-за которого покупательная способность денег снижается.</p></div></article><article class="indicator"><span class="symbol">EMP</span><div><h3>Безработица</h3><p>Доля рабочей силы, которая не имеет работы, но ищет её и готова приступить к работе.</p></div></article><article class="indicator"><span class="symbol">NX</span><div><h3>Чистый экспорт</h3><p>Разница между стоимостью экспорта и импорта товаров и услуг.</p></div></article></div></div></section>
-<section class="section" id="world"><div class="wrap"><div class="split"><div><p class="eyebrow">03 / ЗА ПРЕДЕЛАМИ ГРАНИЦ</p><h2>Мир связан <em>торговлей.</em></h2></div><p class="summary">Международный обмен помогает странам получать товары, технологии и ресурсы, которые сложно или невыгодно производить самостоятельно.</p></div><div class="trade"><figure><svg viewBox="0 0 560 340" role="img" aria-labelledby="globe-title"><title id="globe-title">Земной шар и маршруты международной торговли</title><rect width="560" height="340" fill="#dfe8e3"/><circle cx="280" cy="155" r="112" fill="#263f50"/><path d="M205 95l30-25 40 12 15 26-25 20-8 35-30 12-18-32-30-10zm105 70 35-20 35 15-8 40-28 25-22-20z" fill="#c7f36a"/><path d="M75 265Q280 20 480 260M90 190Q280 340 470 120" fill="none" stroke="#8ba35d" stroke-width="3" stroke-dasharray="7 7"/><g fill="#263f50"><rect x="55" y="270" width="110" height="40"/><rect x="385" y="270" width="120" height="40"/></g><g stroke="#c7f36a"><path d="M80 270v40m28-40v40m28-40v40M410 270v40m30-40v40m30-40v40" /></g></svg><figcaption class="small">ГЛОБАЛЬНЫЕ СВЯЗИ / ТОРГОВЫЕ ПОТОКИ</figcaption></figure><div class="trade-list"><article><h3>Экспорт</h3><p>Продажа товаров и услуг за рубеж. Экспорт создаёт спрос на продукцию национальных производителей.</p></article><article><h3>Импорт</h3><p>Покупка товаров и услуг у других стран. Импорт расширяет выбор и даёт доступ к недостающим ресурсам.</p></article><article><h3>Валютный курс</h3><p>Цена одной валюты, выраженная в другой. Курс влияет на стоимость международных покупок и продаж.</p></article><a href="https://www.wto.org/" target="_blank" rel="noopener noreferrer">Изучить международную торговлю в ВТО ↗</a></div></div></div></section>
-<section class="section dark" id="practice"><div class="wrap practice"><div><p class="eyebrow">04 / ПРИМЕНИ ЗНАНИЯ</p><h2>Экономика любит <em>расчёты.</em></h2><p class="summary">Посчитай темп роста условного показателя. Введи начальное и конечное значение — результат появится автоматически.</p><p><strong>Формула:</strong> (новое / старое − 1) × 100%</p></div><div class="calc"><form id="growth-form"><label for="start">Начальное значение</label><input id="start" type="number" min=".01" step="any" value="120" required><label for="end">Конечное значение</label><input id="end" type="number" min="0" step="any" value="138" required><button class="btn" type="submit">Рассчитать →</button></form><output class="result" aria-live="polite"><span>ИЗМЕНЕНИЕ ПОКАЗАТЕЛЯ</span><strong id="answer">+15,0%</strong><span id="explain">Показатель вырос относительно начального значения.</span></output><p class="small">Учебный расчёт на условных данных, не официальная статистика.</p></div></div></section>
-<section class="section"><div class="wrap resources"><div><p class="eyebrow">05 / ИСТОЧНИКИ</p><h2>Учись у <em>первоисточников.</em></h2></div><div><a href="https://www.worldbank.org/" target="_blank" rel="noopener noreferrer"><span>01</span><strong>World Bank</strong> — мировые данные и исследования ↗</a><a href="https://www.imf.org/" target="_blank" rel="noopener noreferrer"><span>02</span><strong>IMF</strong> — международная валютная система ↗</a><a href="https://www.oecd.org/" target="_blank" rel="noopener noreferrer"><span>03</span><strong>OECD</strong> — аналитика и экономическая политика ↗</a><a href="https://www.wto.org/" target="_blank" rel="noopener noreferrer"><span>04</span><strong>WTO</strong> — мировая торговля ↗</a></div></div></section>
-</main><footer class="footer"><div class="wrap foot"><strong>ECONOMICA</strong><span>Понимать экономику — значит лучше понимать мир.</span><span>© <span id="year">2026</span> Учебный проект по HTML5</span></div></footer>
-<script>
-const form=document.querySelector('#growth-form'),start=document.querySelector('#start'),end=document.querySelector('#end'),answer=document.querySelector('#answer'),explain=document.querySelector('#explain');function calculate(e){e.preventDefault();const a=Number(start.value),b=Number(end.value);if(!Number.isFinite(a)||!Number.isFinite(b)||a<=0||b<0){answer.textContent='—';explain.textContent='Проверь введённые значения.';return}const rate=(b/a-1)*100;answer.textContent=(rate>0?'+':'')+rate.toLocaleString('ru-RU',{maximumFractionDigits:2})+'%';explain.textContent=rate>0?'Показатель вырос относительно начального значения.':rate<0?'Показатель снизился относительно начального значения.':'Показатель не изменился.'}form.addEventListener('submit',calculate);form.addEventListener('input',calculate);document.querySelector('#year').textContent=new Date().getFullYear();
-</script>
-</body></html>
+  <header>
+    <div class="container">
+      <h1>Инфляция — простыми словами</h1>
+      <nav aria-label="Основная навигация">
+        <a href="#definition">Что это</a>
+        <a href="#causes">Причины</a>
+        <a href="#effects">Последствия</a>
+        <a href="#example">Пример</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="definition">
+      <h2>Что такое инфляция?</h2>
+      <p><strong>Инфляция</strong> — это устойчивый рост общего уровня цен на товары и услуги. Когда цены повышаются, на одну и ту же сумму денег можно купить меньше товаров. Поэтому снижается покупательная способность денег.</p>
+      <figure>
+        <img class="photo" src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=1200&q=80" alt="Калькулятор, документы и финансовые расчёты на рабочем столе">
+        <figcaption>Финансовые расчёты — один из способов изучать экономические изменения. Фото: Unsplash.</figcaption>
+      </figure>
+    </section>
+
+    <section id="causes">
+      <h2>Основные причины инфляции</h2>
+      <p>Инфляция может возникать по разным причинам. Чаще всего выделяют следующие:</p>
+      <ul>
+        <li><strong>Рост спроса.</strong> Покупатели хотят приобрести больше товаров, чем производители могут предложить.</li>
+        <li><strong>Увеличение издержек.</strong> Дорожают сырьё, транспорт, энергия и труд, поэтому компании повышают цены.</li>
+        <li><strong>Увеличение денежной массы.</strong> Если количество денег растёт быстрее объёма товаров и услуг, это может усиливать инфляцию.</li>
+      </ul>
+    </section>
+
+    <section id="effects">
+      <h2>Последствия инфляции</h2>
+      <h3>Для населения</h3>
+      <p>При росте цен реальные доходы людей могут снижаться. Особенно заметно это для тех, чьи зарплаты и пенсии не успевают увеличиваться.</p>
+      <h3>Для бизнеса</h3>
+      <p>Компаниям становится сложнее планировать расходы и устанавливать цены. При высокой инфляции растёт неопределённость.</p>
+      <h3>Для экономики страны</h3>
+      <p>Умеренная инфляция считается обычным явлением для современной экономики, но слишком высокая и нестабильная инфляция мешает экономическому развитию.</p>
+    </section>
+
+    <section id="example">
+      <h2>Простой пример</h2>
+      <p>Представим, что год назад буханка хлеба стоила 50 рублей, а сейчас — 55 рублей.</p>
+      <div class="note">
+        <strong>Расчёт изменения цены:</strong><br>
+        (55 − 50) / 50 × 100% = 10%.
+        <p>Цена хлеба выросла на 10%. Это пример изменения цены одного товара, а не точный показатель общей инфляции.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Как измеряют инфляцию?</h2>
+      <p>Для оценки инфляции часто используют индекс потребительских цен (ИПЦ). Он показывает, как со временем меняется стоимость набора товаров и услуг, которые обычно покупают домохозяйства.</p>
+      <p>Подробнее можно узнать на сайте <a href="https://rosstat.gov.ru/" target="_blank" rel="noopener noreferrer">Росстата</a> и <a href="https://www.cbr.ru/" target="_blank" rel="noopener noreferrer">Банка России</a>.</p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>Учебный проект по HTML5 · Тема: «Инфляция»</p>
+    </div>
+  </footer>
+</body>
+</html>
